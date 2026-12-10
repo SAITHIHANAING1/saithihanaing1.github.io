@@ -66,6 +66,22 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .site-nav { display: flex; flex-wrap: wrap; gap: 6px 20px; color: var(--dim); }
 .site-nav a { text-decoration: none; }
 
+/* Phone menu button: only shown on narrow screens once script.js has run. */
+.nav-toggle {
+  display: none;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  font: 500 0.875rem/1 var(--mono);
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  cursor: pointer;
+}
+.nav-toggle:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.is-open .nav-toggle { border-color: var(--blue); color: var(--blue); }
+
 /* ---------- Hero ---------- */
 .hero {
   display: grid;
@@ -181,6 +197,8 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
   align-items: baseline;
 }
 .row:first-child { padding-top: 0; }
+/* The section's own top rule already separates it from the next one. */
+.row:last-child { border-bottom: 0; padding-bottom: 0; }
 .marker { width: 10px; height: 10px; border-radius: 2px; background: var(--blue); transform: translateY(1px); }
 .marker--blue { background: var(--blue); }
 .marker--magenta { background: var(--magenta); }
@@ -249,8 +267,50 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 
 /* ---------- Narrow screens ---------- */
 @media (max-width: 760px) {
+  /* Anchor jumps land below the sticky header. */
+  html { scroll-padding-top: 76px; }
+
+  /* Header: slim sticky bar with a Menu button (script.js adds .has-menu). */
+  .site-head.has-menu {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  .site-head .wrap { position: relative; align-items: center; padding-block: 8px; }
+  .site-head .name { display: inline-block; padding-block: 11px; }
+  .site-nav a { display: inline-block; padding-block: 11px; }
+  .has-menu .wrap { flex-wrap: nowrap; }
+  .has-menu .nav-toggle { display: inline-flex; }
+  .has-menu .site-nav { display: none; }
+  .has-menu.is-open .site-nav {
+    display: grid;
+    gap: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 4px max(var(--gutter), env(safe-area-inset-right, 0px)) 10px max(var(--gutter), env(safe-area-inset-left, 0px));
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    font-size: 1rem;
+    color: var(--ink);
+  }
+  .has-menu.is-open .site-nav a { padding-block: 12px; border-top: 1px solid var(--line); }
+  .has-menu.is-open .site-nav a:first-child { border-top: 0; }
+
+  /* Links big enough to tap (44px tall). */
+  .hero-links, .more-links { gap: 0 24px; }
+  .hero-links a, .row-links a, .more-links a, .site-foot nav a, .crumb a, .contact a {
+    display: inline-block;
+    padding-block: 11px;
+  }
+  .row-links { margin-block: -6px; }
+  .site-foot .wrap { padding-block: 20px 32px; }
+
   .hero { grid-template-columns: 1fr; gap: 28px; padding-block: 24px 44px; }
-  .hero .frame { max-width: 260px; }
+  .hero .frame { max-width: 220px; }
   .tag::after { font-size: 0.55rem; padding: 2px 4px; top: -5px; left: -5px; }
   .section { grid-template-columns: 1fr; gap: 12px; padding-block: 36px; }
   .row { grid-template-columns: 12px minmax(0, 1fr); }

@@ -16,7 +16,8 @@
 <header class="site-head">
   <div class="wrap">
     <a class="name" href="index.html">Sai Thiha Naing</a>
-    <nav class="site-nav" aria-label="Main">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="index.html#experience">Experience</a>
       <a href="index.html#projects">Projects</a>
       <a href="index.html#skills">Skills</a>
@@ -40,7 +41,7 @@
           <p class="row-desc">Telegram bot for tracking expenses. A local LLM (Qwen 2.5 on Ollama) reads messages like "grab 12.40" and files them in SQLite. Two users, each with their own database, currency and timezone, plus an admin role. The language model runs on my own machine, not in the cloud.</p>
         </div>
         <span></span>
-        <p class="row-meta">Python · Ollama · SQLite · Telegram API</p>
+        <p class="row-meta">Python&nbsp;· Ollama&nbsp;· SQLite&nbsp;· Telegram&nbsp;API</p>
       </li>
       <li class="row">
         <span class="marker marker--green" aria-hidden="true"></span>
@@ -49,7 +50,7 @@
           <p class="row-desc">I send rough notes and photos to a Telegram bot. It drafts a post in my voice with Claude, I ask for changes, and an automatic check looks for typos, confidential details and photo problems. It only posts through the LinkedIn API after I approve, either now or on the weekly schedule.</p>
         </div>
         <span></span>
-        <p class="row-meta">Python · Claude API · LinkedIn API · Telegram API</p>
+        <p class="row-meta">Python&nbsp;· Claude&nbsp;API&nbsp;· LinkedIn&nbsp;API&nbsp;· Telegram&nbsp;API</p>
       </li>
       <li class="row">
         <span class="marker marker--blue" aria-hidden="true"></span>
@@ -58,7 +59,7 @@
           <p class="row-desc">Collected lap-time, sector, pit-stop and weather data from the official F1 APIs, cleaned it, and explored it with pandas and SQL. The charts show which tyre strategies paid off and how humidity changed lap times.</p>
         </div>
         <div class="row-links"><a href="https://f1-analysis-by-zwe-sai.streamlit.app/" target="_blank" rel="noopener noreferrer">Live app ↗</a></div>
-        <p class="row-meta">Python · pandas · SQL · Matplotlib · Streamlit</p>
+        <p class="row-meta">Python&nbsp;· pandas&nbsp;· SQL&nbsp;· Matplotlib&nbsp;· Streamlit</p>
       </li>
       <li class="row">
         <span class="marker marker--magenta" aria-hidden="true"></span>
@@ -67,7 +68,7 @@
           <p class="row-desc">Photo sharing app with multi-file upload, search and role-based access. Images are resized in the background with Celery, which halved page-load time.</p>
         </div>
         <span></span>
-        <p class="row-meta">Flask · Jinja · SQLite · Celery · JavaScript</p>
+        <p class="row-meta">Flask&nbsp;· Jinja&nbsp;· SQLite&nbsp;· Celery&nbsp;· JavaScript</p>
       </li>
       <li class="row">
         <span class="marker marker--green" aria-hidden="true"></span>
@@ -76,7 +77,7 @@
           <p class="row-desc">Turns a photo from your camera or an upload into black-and-white pixel art with Floyd–Steinberg dithering, then reveals it on a split-flap board that flips row by row. Plain HTML, CSS and JavaScript with no dependencies.</p>
         </div>
         <div class="row-links"><a href="https://github.com/SAITHIHANAING1/FlipFun" target="_blank" rel="noopener noreferrer">Code ↗</a></div>
-        <p class="row-meta">JavaScript · Canvas · image processing</p>
+        <p class="row-meta">JavaScript&nbsp;· Canvas&nbsp;· image&nbsp;processing</p>
       </li>
     </ul>
 
@@ -98,5 +99,6 @@
   </div>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>

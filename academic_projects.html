@@ -16,7 +16,8 @@
 <header class="site-head">
   <div class="wrap">
     <a class="name" href="index.html">Sai Thiha Naing</a>
-    <nav class="site-nav" aria-label="Main">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="index.html#experience">Experience</a>
       <a href="index.html#projects">Projects</a>
       <a href="index.html#skills">Skills</a>
@@ -41,7 +42,7 @@
           <p class="row-desc">Epilepsy support platform with modules for login, seizure monitoring, safety zones, caregiver training and predictive reporting. Safety zones are drawn on a Leaflet map, and live vitals and risk forecasts are charted with Chart.js. Data lives in cloud PostgreSQL with strict validation. Designed first in Figma, then built in a GitHub monorepo with one branch per module and pytest running in GitHub Actions.</p>
         </div>
         <div class="row-links"><a href="https://github.com/SAITHIHANAING1/SafeStep" target="_blank" rel="noopener noreferrer">Code ↗</a></div>
-        <p class="row-meta">Flask · Jinja2 · PostgreSQL · Bootstrap 5 · Leaflet.js · Chart.js · GitHub Actions</p>
+        <p class="row-meta">Flask&nbsp;· Jinja2&nbsp;· PostgreSQL&nbsp;· Bootstrap&nbsp;5&nbsp;· Leaflet.js&nbsp;· Chart.js&nbsp;· GitHub&nbsp;Actions</p>
       </li>
       <li class="row">
         <span class="marker marker--magenta" aria-hidden="true"></span>
@@ -50,7 +51,7 @@
           <p class="row-desc">Blended sales, inventory, brand and staff data into four interactive Tableau dashboards with filters, parameters and calculated fields. Found a 48% peak repeat-customer rate, a 45% revenue spike from flash sales, SKU imbalances and the top-performing staff, and turned them into nine recommendations.</p>
         </div>
         <span></span>
-        <p class="row-meta">Tableau · data blending · calculated fields</p>
+        <p class="row-meta">Tableau&nbsp;· data&nbsp;blending&nbsp;· calculated&nbsp;fields</p>
       </li>
       <li class="row">
         <span class="marker marker--green" aria-hidden="true"></span>
@@ -68,7 +69,7 @@
           <p class="row-desc">Team project with four front-end developers. I built the sign-up and login module and the responsive Facilities page, and ran our daily stand-ups to keep the design consistent.</p>
         </div>
         <span></span>
-        <p class="row-meta">HTML · CSS · JavaScript</p>
+        <p class="row-meta">HTML&nbsp;· CSS&nbsp;· JavaScript</p>
       </li>
     </ul>
 
@@ -90,5 +91,6 @@
   </div>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
