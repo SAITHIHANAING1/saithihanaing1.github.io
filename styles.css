@@ -129,7 +129,7 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .frame {
   position: relative;
   margin: 26px 0 0;
-  aspect-ratio: 637 / 720;
+  aspect-ratio: 600 / 720;
   max-width: 100%;
   background: var(--frame);
 }
@@ -153,8 +153,8 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .box--blue { --box: var(--blue); }
 .box--magenta { --box: var(--magenta); }
 .box--green { --box: var(--green); }
-.box--person { inset: 3% 1% 0 1%; }
-.box--face { top: 6%; bottom: 40%; left: 27%; right: 27%; }
+.box--person { inset: 4% 1% 0 1%; }
+.box--face { top: 5%; bottom: 38%; left: 24%; right: 24%; }
 /* Face label hangs below its box so it never covers the person label. */
 .box--face::before { top: auto; bottom: -21px; }
 
